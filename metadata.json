@@ -1,0 +1,6 @@
+{
+  "name": "Echoghastz",
+  "description": "AI-powered bi-directional translation platform bridging speech, sign language, and tactile inputs (Morse/Braille) using Gemini and MediaPipe.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["Real-time CV", "Multimodal Translation", "AI Synthesis"]
+}
